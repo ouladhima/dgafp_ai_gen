@@ -1,0 +1,42 @@
+python-dotenv
+
+sqlalchemy
+psycopg2
+pgvector
+
+streamlit>=1.38
+extra_streamlit_components
+streamlit-aggrid
+# streamlit_scrollable_textbox
+
+st-annotated-text
+
+# streamlit-autorefresh
+# st-btn-group
+
+Image
+
+imapclient
+
+pytz
+
+chromadb
+langchain_chroma
+langchain_huggingface
+langchain_community==0.2.17
+
+# The package 'openpyxl' (needed for CSVLoader)
+openpyxl
+
+uuid
+sentence-transformers
+replicate
+
+
+pandas==2.2.2
+# numpy
+# scikit-learn
+
+certifi
+
+html2text

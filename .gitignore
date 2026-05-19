@@ -1,0 +1,30 @@
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+app/cron/.docker_env.sh
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# Logs and runtime output
+logs/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/

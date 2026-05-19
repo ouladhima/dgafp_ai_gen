@@ -1,0 +1,2 @@
+# !!! IMPORTANT !!! we need to specify the ABSOLUTE FILE PATH
+30 0,12 * * * root /usr/src/streamlit_app/app/cron/execute_cron.sh 1 > /dev/null 2>&1
